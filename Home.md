@@ -5,4 +5,8 @@ When you write your own Forth, you need test cases to make sure the words work a
 
 The pages are organized by theme (loops, etc) and alphabetically on each page. 
 
+## Further Information
+
+[ANSI Forth list of words](http://forth-standard.org/standard/alpha)   
+[Gforth list of words](https://www.complang.tuwien.ac.at/forth/gforth/Docs-html/Word-Index.html)   
 
